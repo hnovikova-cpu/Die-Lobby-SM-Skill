@@ -21,14 +21,23 @@ Step 7 — Ablage               Ordner anlegen, alle Dateien speichern
 
 ## Step 0 — Output-Format Checkpoint
 
-**Immer zuerst fragen**, bevor Fotos analysiert werden:
+**Immer zuerst fragen**, bevor Fotos analysiert werden — in dieser Reihenfolge:
 
+### Frage 1 — Format
 > "Ich habe die Fotos erhalten. Was soll das Ergebnis sein?
 > - **Ein Bild** — ein starkes Einzelfoto mit Vorlage-Overlay (Layout C)
 > - **Collage** — 2–4 Fotos zusammengestellt (Layout A, B oder D)
 > - **Carousel** — mehrere Slides (Wissen-Format mit Gradient-Hintergrund)"
 
-Dann je nach Antwort:
+### Frage 2 — Thema & Caption-Info
+> "Damit ich auch den Post-Text schreiben kann:
+> - Was ist das **Thema / der Anlass** des Posts? (z.B. Workshop, Zertifikat, Event-Einladung, Branchennews)
+> - Gibt es **Namen, Daten oder Links**, die in den Text sollen?
+> - **Ton:** eher fachlich (Branchenthema, Dienstleistung) oder persönlich (Glückwunsch, Event-Einladung)?"
+
+Diese Infos werden in Step 6 für die Caption verwendet.
+
+Dann je nach Format-Antwort:
 
 | Antwort | Nächster Schritt |
 |---|---|
@@ -173,32 +182,42 @@ Da die Collage in Canva zusammengebaut wird, liefert Claude einen klaren Step-by
 
 ## Step 5 — Caption schreiben
 
-Photo-Post Captions folgen einem eigenen Stil — nahbar, storytelling-orientiert, nicht werblich.
+**Stilreferenz:** Immer `references/caption-style.md` lesen — dort sind echte Beispiel-Posts und alle Regeln.
+
+### Ton-Entscheidung (aus Step 0 Antworten)
+
+| Anlass | Anrede | Ton |
+|---|---|---|
+| News / Branchenthema / Dienstleistung | Sie | Fachlich, sachlich, kompetent |
+| Glückwunsch / Achievement / Azubi | du (Person), wir (Lobby) | Warm, persönlich |
+| Event / Einladung / Community | ihr | Einladend, offen, locker |
+| Recruiting | Sie oder du | Mutig, direkt |
 
 ### Struktur
 ```
-[Eröffnung — 1 Satz, der das Bild erklärt oder eine Emotion transportiert]
+[Hook — 1 Satz, Kern direkt: Datum+Fakt / Name+Leistung / Event-Name]
 
-[Story — 2–3 kurze Absätze: Was war das? Wer war dabei? Was bedeutet es?]
+[Kontext — 1–2 Absätze: Warum relevant? Was bedeutet es?]
 
-[Abschluss — Glückwunsch, Dank oder Ausblick]
+[Details — optional: Bullet-Liste bei Fakten/Anforderungen ODER Ort/Zeit bei Events]
 
-[CTA — optional: "Mehr dazu in den Kommentaren" / "Schreib uns" / kein CTA bei reinen Glückwunsch-Posts]
+[Abschluss — Würdigung, Fazit oder Ausblick]
+
+[CTA — nur wenn Aktion erwartet: Anmeldung, Kontakt. Bei Glückwunsch-Posts: kein CTA]
 
 [Hashtags]
 ```
 
-### Ton für Photo-Posts
-- Menschlich und warm — echte Momente verdienen echte Worte
-- Keine Floskeln ("Wir sind stolz darauf…" → besser spezifisch sein)
-- Namen nennen wenn möglich (macht es persönlicher)
-- Kurz halten — das Foto trägt die Hauptlast
+### Regeln
+- Direkt starten — kein "Wir freuen uns bekannt zu geben..."
+- Namen nennen wenn möglich
+- Max. 3–4 Emojis — bedeutungstragend, nicht dekorativ
+- Länge: 150–250 Wörter
 
-### Hashtag-Strategie für Events/Photo-Posts
-- 3–5 Branded: `#dieLobby #LobbyRegensburg`
-- 5–8 Themen-Tags: event-spezifisch (z.B. `#IHKRegensburg #Ausbildung #Zertifikat`)
-- 3–5 Reichweiten-Tags: `#Regensburg #Bayern #Unternehmen`
-- Weniger ist mehr bei Photo-Posts — nicht alle 30 ausschöpfen
+### Hashtag-Strategie — LinkedIn
+- Format: `Hashtag#tag` (LinkedIn-spezifisch)
+- **3–6 Tags** — nicht mehr
+- Mix: 1–2 Branded (`Hashtag#dielobby`), 2–3 Themen-Tags, 1 Regional wenn relevant
 
 ---
 
